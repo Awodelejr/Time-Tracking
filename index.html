@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Time Tracking</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <section class="dashboard">
+        <div class="profile">
+          <img src="./images/image-jeremy.png" alt="Jeremy's profile picture" />
+          <div class="profile-info">
+            <p>Report for</p>
+            <h1>Jeremy Robson</h1>
+          </div>
+        </div>
+
+        <div class="timeframes">
+          <button class="timeframe-btn" data-timeframe="daily">Daily</button>
+          <button class="timeframe-btn" data-timeframe="weekly">Weekly</button>
+          <button class="timeframe-btn" data-timeframe="monthly">
+            Monthly
+          </button>
+        </div>
+      </section>
+      <section class="work">
+        <div class="work-icon">
+          <img src="./images/icon-work.svg" alt="work icon" />
+        </div>
+        <div class="work-info">
+          <div class="work-header">
+            <h3>Work</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="work-hours">
+            <h1 class="current-hours">
+              <span id="work-current-hour">0</span> hrs
+            </h1>
+            <p class="work-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+      <section class="play">
+        <div class="play-icon">
+          <img src="./images/icon-play.svg" alt="play icon" />
+        </div>
+        <div class="play-info">
+          <div class="play-header">
+            <h3>Play</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="play-hours">
+            <h1 class="current-hours">
+              <span id="play-current-hour">0</span> hrs
+            </h1>
+            <p class="play-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+      <section class="study">
+        <div class="study-icon">
+          <img src="./images/icon-study.svg" alt="study icon" />
+        </div>
+        <div class="study-info">
+          <div class="study-header">
+            <h3>Study</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="study-hours">
+            <h1 class="current-hours">
+              <span id="study-current-hour">0</span> hrs
+            </h1>
+            <p class="study-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+      <section class="exercise">
+        <div class="exercise-icon">
+          <img src="./images/icon-exercise.svg" alt="exercise icon" />
+        </div>
+        <div class="exercise-info">
+          <div class="exercise-header">
+            <h3>Exercise</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="exercise-hours">
+            <h1 class="current-hours">
+              <span id="exercise-current-hour">0</span> hrs
+            </h1>
+            <p class="exercise-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+      <section class="social">
+        <div class="social-icon">
+          <img src="./images/icon-social.svg" alt="social icon" />
+        </div>
+        <div class="social-info">
+          <div class="social-header">
+            <h3>Social</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="social-hours">
+            <h1 class="current-hours">
+              <span id="social-current-hour">0</span> hrs
+            </h1>
+            <p class="social-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+      <section class="self-care">
+        <div class="self-care-icon">
+          <img src="./images/icon-self-care.svg" alt="self care icon" />
+        </div>
+        <div class="self-care-info">
+          <div class="self-care-header">
+            <h3>Self Care</h3>
+            <img src="./images/icon-ellipsis.svg" alt="three dots icon" />
+          </div>
+          <div class="self-care-hours">
+            <h1 class="current-hours">
+              <span id="self-care-current-hour">0</span> hrs
+            </h1>
+            <p class="self-care-previous-hours">Last Week - 0 hrs</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
